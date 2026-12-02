@@ -94,35 +94,45 @@ ni no,UNION/FEDERACION,NOMBRE,EMAIL,CONTACTO,AREA,FECHA
 93,UAR,Pedro Imhoff,pedroimhoff9@gmail.com,+54 9 341 682-1335,Coaching,Diciembre 2026
 94,UAR,Santiago García Botta,santiago_gb@hotmail.com,+54 9 11 5593-6718,Coaching,Diciembre 2026
 95,UAR,Lucas Schonamsgruber,lschonamsgruber@gmail.com,+54 9 11 7385-0145,Coaching,Diciembre 2026
-96,Chile,Percy Rasmussen,prasmussen@chilerugby.org,+56 9 7125 3470,Coaching,Diciembre 2026
-97,INVITADO,Ignacio Rodriguez,,,Coaching,Diciembre 2026
-98,INVITADO,Felipe Caino / Carlos Caceres,,,Coaching,Diciembre 2026
+96,INVITADO,Ignacio Rodriguez,,,Coaching,Diciembre 2026
+97,INVITADO,Carlos Caceres,,,Coaching,Diciembre 2026
+98,INVITADO,Federico Amelong,,,Coaching,Diciembre 2026
 99,URU,Sebastián Golarte,sebagolarte.sg@gmail.com,+598 92 120 912,Preparación Física,Diciembre 2026
 100,CBRU,Joao Vicente Soares,joao.vicente@brasilrugby.com.br,+55 11 98624-9050,Preparación Física,Diciembre 2026
 101,UAR,Maximiliano Soria,maximiliano.soria@uar.com.ar,+54 9 351 529-8895,Preparación Física,Diciembre 2026
 102,Chile,Fernando Figueroa,ffigueroa@chilerugby.org,+56 9 3343 7176,Preparación Física,Diciembre 2026
 103,INVITADO,Rodrigo Adrian Villamagna Solis,rovillamagna@gmail.com,54 9 0351 3200824,Preparación Física,Diciembre 2026
-104,URU,Agustina Muñiz,agustina.muniz.cei@gmail.com,+598 99 520 135,Nutrición,Diciembre 2026
-105,CBRU,Bruna Callegari,bruna.callegari@brasilrugby.com.br,+55 11 96452-1571,Nutrición,Diciembre 2026
-106,URP,María Belén Britez Burro,belenbritez98@gmail.com,+595 981 108571,Nutrición,Diciembre 2026
-107,UAR,Florencia López Meyer,liclopezmeyer@gmail.com,+54 9 11 6849-3222,Nutrición,Diciembre 2026
-108,Chile,Triana Fernández,tfernandezandreani@gmail.com,+56 9 8741 2967,Nutrición,Diciembre 2026
-109,URU,Emmanuel Lorenzo,emmanuellorenzorocha@hotmail.com,+598 91 208 994,Médico,Diciembre 2026
-110,CBRU,Thiago Macota,thiago.macota@brasilrugby.com.br,+55 11 96338-8020,Médico,Diciembre 2026
-111,URP,Danilo Trinidad,odts2017@gmail.com,+595 971 223227,Médico,Diciembre 2026
-112,UAR,Santiago Cativiela,drscativiela@gmail.com,+54 9 3476 61-5920,Médico,Diciembre 2026
-113,Chile,Florencia Gómez,florencia.gomez.ivars@gmail.com,+56 9 5412 8472,Médico,Diciembre 2026
-114,CBRU,Luiz Felipe Silva,felipe.silva.270901@gmail.com,+55 12 99790-1191,Video & Análisis,Diciembre 2026
-115,Chile,Nicolás Tapia,ntapia@chilerugby.org,+56 9 7865 6088,Video & Análisis,Diciembre 2026
-116,URU,Rafael Bianchi,rafael.bianchi.algorta@gmail.com,+598 99 659 068,Team Manager,Diciembre 2026
-117,UAR,Juan Ignacio Vattuone,juan.vattuone@uar.com.ar,+54 9 11 5912-8558,Team Manager,Diciembre 2026
-118,Chile,Germán Saavedra,gsaavedra@chilerugby.org,+56 9 5358 3613,Team Manager,Diciembre 2026
-119,INVITADO,Maria Gabriela Noya,,+549 3424078879,Team Manager,Diciembre 2026
-120,CBRU,Mateus Barbosa,mateus.barbosa@brasilrugby.com.br,+55 11 95741-6189,Fisio,Diciembre 2026
-121,UAR,Leandro Pierucci,leanpi@hotmail.com,+54 9 341 323-3245,Fisio,Diciembre 2026
-122,Chile,Felipe Galaz,fgalaz@chilerugby.org,+56 9 7200 3969,Fisio,Diciembre 2026
-123,INVITADO,Silvana Mariel  Luna,lunasilvanamariel@gmail.com,+549 3425226122,Fisio,Diciembre 2026
-124,URU,Juan Luca Terra,juanluterra04@gmail.com,+598 98 606 695,Match Official,Diciembre 2026
-125,UAR,Joaquín Zapata,joaquin_zapata_@outlook.com,+54 9 342 530-0942,Match Official,Diciembre 2026
-126,URU,Felipe Alonso,feloalonso97@gmail.com,+598 96 113 197,Logística & Utilería,Diciembre 2026
-127,UAR,Federico Bonesso,bonessofederico@gmail.com,+54 9 341 601-3137,Logística & Utilería,Diciembre 2026
+104,INVITADO,Juan Martín Bernabeu,,,Preparación Física,Diciembre 2026
+105,URU,Agustina Muñiz,agustina.muniz.cei@gmail.com,+598 99 520 135,Nutrición,Diciembre 2026
+106,CBRU,Bruna Callegari,bruna.callegari@brasilrugby.com.br,+55 11 96452-1571,Nutrición,Diciembre 2026
+107,URP,María Belén Britez Burro,belenbritez98@gmail.com,+595 981 108571,Nutrición,Diciembre 2026
+108,UAR,Florencia López Meyer,liclopezmeyer@gmail.com,+54 9 11 6849-3222,Nutrición,Diciembre 2026
+109,Chile,Triana Fernández,tfernandezandreani@gmail.com,+56 9 8741 2967,Nutrición,Diciembre 2026
+110,INVITADO,Lisa Clara Mujica,,,Nutrición,Diciembre 2026
+111,URU,Emmanuel Lorenzo,emmanuellorenzorocha@hotmail.com,+598 91 208 994,Médico,Diciembre 2026
+112,CBRU,Thiago Macota,thiago.macota@brasilrugby.com.br,+55 11 96338-8020,Médico,Diciembre 2026
+113,URP,Danilo Trinidad,odts2017@gmail.com,+595 971 223227,Médico,Diciembre 2026
+114,UAR,Santiago Cativiela,drscativiela@gmail.com,+54 9 3476 61-5920,Médico,Diciembre 2026
+115,Chile,Florencia Gómez,florencia.gomez.ivars@gmail.com,+56 9 5412 8472,Médico,Diciembre 2026
+116,INVITADO,Geronimo Dorigon,,,Médico,Diciembre 2026
+117,CBRU,Luiz Felipe Silva,felipe.silva.270901@gmail.com,+55 12 99790-1191,Video & Análisis,Diciembre 2026
+118,Chile,Nicolás Tapia,ntapia@chilerugby.org,+56 9 7865 6088,Video & Análisis,Diciembre 2026
+119,INVITADO,Ezequiel Maria Picone Mandelli,,,Video & Análisis,Diciembre 2026
+120,INVITADO,Claudio Ernesto Brandolini,,,Video & Análisis,Diciembre 2026
+121,INVITADO,Juan Ignacio Brandolini,,,Video & Análisis,Diciembre 2026
+122,UAR,Lucas Santiago David Brouwer de Koning,lbrouwerdekoning@gmail.com,,Video & Análisis,Diciembre 2026
+123,URU,Rafael Bianchi,rafael.bianchi.algorta@gmail.com,+598 99 659 068,Team Manager,Diciembre 2026
+124,UAR,Juan Ignacio Vattuone,juan.vattuone@uar.com.ar,+54 9 11 5912-8558,Team Manager,Diciembre 2026
+125,Chile,Germán Saavedra,gsaavedra@chilerugby.org,+56 9 5358 3613,Team Manager,Diciembre 2026
+126,INVITADO,Maria Gabriela Noya,,+549 3424078879,Team Manager,Diciembre 2026
+127,CBRU,Mateus Barbosa,mateus.barbosa@brasilrugby.com.br,+55 11 95741-6189,Fisio,Diciembre 2026
+128,UAR,Leandro Pierucci,leanpi@hotmail.com,+54 9 341 323-3245,Fisio,Diciembre 2026
+129,Chile,Felipe Galaz,fgalaz@chilerugby.org,+56 9 7200 3969,Fisio,Diciembre 2026
+130,INVITADO,Silvana Mariel Luna,lunasilvanamariel@gmail.com,+549 3425226122,Fisio,Diciembre 2026
+131,INVITADO,Gaspar Gimenez,,,Fisio,Diciembre 2026
+132,INVITADO,Federico Gabriel Ponce,,,Fisio,Diciembre 2026
+133,URU,Juan Luca Terra,juanluterra04@gmail.com,+598 98 606 695,Match Official,Diciembre 2026
+134,UAR,Joaquín Zapata,joaquin_zapata_@outlook.com,+54 9 342 530-0942,Match Official,Diciembre 2026
+135,URU,Felipe Alonso,feloalonso97@gmail.com,+598 96 113 197,Logística & Utilería,Diciembre 2026
+136,UAR,Federico Bonesso,bonessofederico@gmail.com,+54 9 341 601-3137,Logística & Utilería,Diciembre 2026
+137,INVITADO,Agustin Leiva,,,Logística & Utilería,Diciembre 2026
