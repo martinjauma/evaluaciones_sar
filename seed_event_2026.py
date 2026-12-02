@@ -34,6 +34,7 @@ event_data = {
         {"nombre": "Romina Garavaglia", "area": "NUTRICION"},
         {"nombre": "Martin Nuñez", "area": "FISIO"},
         {"nombre": "Pablo Perez Toranzo", "area": "TEAM MANAGER"},
+        {"nombre": "Guillermo Signorelli", "area": "TEAM MANAGER"},
         {"nombre": "Javier Sorbera Ferrer", "area": "UTILERIA"},
         {"nombre": "Paula Alejandra Mingot", "area": "UTILERIA"}
     ],
