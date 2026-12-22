@@ -23,6 +23,7 @@ event_data = {
         {"nombre": "Daniel Hourcade", "area": "COACHING"},
         {"nombre": "Lucas Piña", "area": "COACHING"},
         {"nombre": "Ricardo Lefort", "area": "COACHING"},
+        {"nombre": "Pablo Bouza", "area": "COACHING"},
         {"nombre": "Rodolfo Ambrosio", "area": "COACHING"},
         {"nombre": "Esteban Meneses", "area": "COACHING"},
         {"nombre": "Pablo Perez", "area": "COACHING"},
