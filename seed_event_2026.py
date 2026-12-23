@@ -27,6 +27,7 @@ event_data = {
         {"nombre": "Rodolfo Ambrosio", "area": "COACHING"},
         {"nombre": "Esteban Meneses", "area": "COACHING"},
         {"nombre": "Pablo Perez", "area": "COACHING"},
+        {"nombre": "Raul Perez", "area": "COACHING"},
         {"nombre": "Gonzalo Santos", "area": "PF"},
         {"nombre": "Martín Mackey", "area": "PF"},
         {"nombre": "Fernando Aguilera", "area": "MEDICA"},
